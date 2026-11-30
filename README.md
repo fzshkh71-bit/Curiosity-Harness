@@ -12,6 +12,8 @@ Before starting the learning journey, the user connects their own model, local o
 
 In terms of how it works is simple, first step before you jump into any subject 
 
+ IMPORTANT INSTRUCTION - go through the start.commmand for mac and start.bat for windows to actually launch this in a local host mode on your browser which will let you connect to the API
+
 Here are few screenshots from the actual webapp
 
 1) Landing page on the webapp
